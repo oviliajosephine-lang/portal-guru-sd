@@ -3,65 +3,59 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#2563eb" />
+  <meta name="theme-color" content="#38bdf8" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="Portal Guru SD" />
-  <title>Portal Guru SD — Pelanggaran &amp; Penilaian Siswa (Kelas 1–6)</title>
+  <title>Portal Guru SD — Ceria, Tertib &amp; Berprestasi (Kelas 1–6)</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root {
-      --background: #f8fafc;
-      --content: #f1f5f9;
+      --background: #fffdf7;
+      --content: #f8f5ff;
       --card: #ffffff;
-      --sidebar: #ffffff;
-      --border: #e2e8f0;
-      --card-border: #e2e8f0;
-      --foreground: #0f172a;
+      --sidebar: #faf7ff;
+      --border: #e5e7eb;
+      --card-border: #ede9fe;
+      --foreground: #1e293b;
       --muted-foreground: #64748b;
       --placeholder: #94a3b8;
-      --code-foreground: #1e293b;
-      --primary: #2563eb;
+      --code-foreground: #334155;
+      --primary: #4f46e5;
       --primary-foreground: #ffffff;
-      --secondary: #e2e8f0;
-      --secondary-foreground: #0f172a;
-      --accent: #dbeafe;
-      --link: #2563eb;
-      --success: #16a34a;
+      --secondary: #e0f2fe;
+      --secondary-foreground: #0369a1;
+      --accent: #fce7f3;
+      --link: #4f46e5;
+      --success: #059669;
       --warning: #d97706;
-      --error: #dc2626;
-      --chart-1: #2563eb;
-      --chart-2: #0891b2;
-      --chart-3: #16a34a;
-      --chart-4: #d97706;
-      --chart-5: #e11d48;
-      --chart-6: #4f46e5;
+      --error: #e11d48;
+      --chart-1: #38bdf8;
+      --chart-2: #34d399;
+      --chart-3: #facc15;
+      --chart-4: #fb923c;
+      --chart-5: #a78bfa;
+      --chart-6: #f472b6;
     }
     html.dark {
       --background: #0f172a;
       --content: #1e293b;
       --card: #162032;
-      --sidebar: #111827;
+      --sidebar: #131c2e;
       --border: #334155;
       --card-border: #273449;
       --foreground: #f1f5f9;
       --muted-foreground: #94a3b8;
       --placeholder: #64748b;
       --code-foreground: #e2e8f0;
-      --primary: #3b82f6;
+      --primary: #818cf8;
       --primary-foreground: #ffffff;
-      --secondary: #334155;
-      --secondary-foreground: #f1f5f9;
-      --accent: #1e3a5f;
-      --link: #60a5fa;
-      --success: #22c55e;
-      --warning: #f59e0b;
-      --error: #f87171;
-      --chart-1: #3b82f6;
-      --chart-2: #06b6d4;
-      --chart-3: #22c55e;
-      --chart-4: #f59e0b;
-      --chart-5: #fb7185;
-      --chart-6: #818cf8;
+      --secondary: #1e3a5f;
+      --secondary-foreground: #bae6fd;
+      --accent: #3b1d4a;
+      --link: #93c5fd;
+      --success: #34d399;
+      --warning: #fbbf24;
+      --error: #fb7185;
     }
     body {
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -76,6 +70,120 @@
     input, select, textarea {
       color-scheme: inherit;
     }
+
+    /* ==================== TEMA CERIA PASTEL SEKOLAH DASAR (SD) ==================== */
+    body.pastel-bg {
+      background-image:
+        radial-gradient(circle at 4% 6%, rgba(125, 211, 252, 0.45) 0%, transparent 38%),
+        radial-gradient(circle at 96% 10%, rgba(244, 114, 182, 0.30) 0%, transparent 36%),
+        radial-gradient(circle at 90% 92%, rgba(251, 191, 36, 0.35) 0%, transparent 40%),
+        radial-gradient(circle at 8% 88%, rgba(52, 211, 153, 0.32) 0%, transparent 38%),
+        radial-gradient(circle at 50% 50%, rgba(196, 181, 253, 0.18) 0%, transparent 55%);
+      background-attachment: fixed;
+    }
+
+    .sd-rainbow-bar {
+      height: 4px;
+      width: 100%;
+      background: linear-gradient(90deg, #38bdf8 0%, #34d399 20%, #facc15 40%, #fb923c 60%, #f472b6 80%, #a78bfa 100%);
+    }
+
+    .pastel-card {
+      box-shadow: 0 10px 28px -12px rgba(99, 102, 241, 0.18), 0 3px 8px -3px rgba(15, 23, 42, 0.06);
+      border-width: 1.5px;
+    }
+
+    .pastel-brand-badge {
+      background: linear-gradient(135deg, #38bdf8 0%, #818cf8 50%, #f472b6 100%) !important;
+      color: #ffffff !important;
+      box-shadow: 0 8px 18px -6px rgba(99, 102, 241, 0.55);
+    }
+
+    .pastel-btn-primary {
+      background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 55%, #06b6d4 100%) !important;
+      color: #ffffff !important;
+      box-shadow: 0 8px 16px -6px rgba(59, 130, 246, 0.55);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+    }
+    .pastel-btn-primary:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.05);
+      box-shadow: 0 12px 20px -8px rgba(59, 130, 246, 0.65);
+    }
+
+    .pastel-kpi-sky {
+      background: linear-gradient(135deg, rgba(186, 230, 253, 0.72), rgba(224, 242, 254, 0.45)) !important;
+      border-color: rgba(56, 189, 248, 0.60) !important;
+    }
+    .pastel-kpi-lavender {
+      background: linear-gradient(135deg, rgba(221, 214, 254, 0.72), rgba(243, 232, 255, 0.45)) !important;
+      border-color: rgba(167, 139, 250, 0.60) !important;
+    }
+    .pastel-kpi-peach {
+      background: linear-gradient(135deg, rgba(253, 230, 138, 0.72), rgba(254, 215, 170, 0.48)) !important;
+      border-color: rgba(251, 146, 60, 0.58) !important;
+    }
+    .pastel-kpi-mint {
+      background: linear-gradient(135deg, rgba(167, 243, 208, 0.72), rgba(209, 250, 229, 0.45)) !important;
+      border-color: rgba(52, 211, 153, 0.60) !important;
+    }
+    .pastel-kpi-rose {
+      background: linear-gradient(135deg, rgba(254, 205, 211, 0.75), rgba(255, 228, 230, 0.48)) !important;
+      border-color: rgba(244, 114, 182, 0.60) !important;
+    }
+
+    #appSidebar {
+      background-image: linear-gradient(180deg, rgba(224, 242, 254, 0.48) 0%, rgba(243, 232, 255, 0.36) 45%, rgba(254, 243, 199, 0.34) 75%, rgba(209, 250, 229, 0.42) 100%);
+    }
+
+    .sidebar-btn {
+      border: 1.5px solid transparent;
+    }
+    .sidebar-btn:hover {
+      background: rgba(255, 255, 255, 0.55) !important;
+      border-color: rgba(147, 197, 253, 0.45);
+    }
+    .sidebar-btn.is-active {
+      background: linear-gradient(135deg, rgba(186, 230, 253, 0.78), rgba(221, 214, 254, 0.72), rgba(251, 207, 232, 0.58)) !important;
+      border: 1.5px solid rgba(129, 140, 248, 0.65) !important;
+      color: var(--foreground) !important;
+      box-shadow: 0 6px 14px -8px rgba(99, 102, 241, 0.45);
+    }
+
+    .sd-icon-coral { background: rgba(254, 205, 211, 0.85); color: #be123c; }
+    .sd-icon-mint { background: rgba(167, 243, 208, 0.85); color: #047857; }
+    .sd-icon-lavender { background: rgba(221, 214, 254, 0.85); color: #6d28d9; }
+
+    .tab-btn[data-tab="siswa"].border-\[var\(--primary\)\] { border-color: #38bdf8 !important; background: rgba(224, 242, 254, 0.45); border-radius: 10px 10px 0 0; }
+    .tab-btn[data-tab="pelanggaran"].border-\[var\(--primary\)\] { border-color: #f472b6 !important; background: rgba(252, 231, 243, 0.45); border-radius: 10px 10px 0 0; }
+    .tab-btn[data-tab="rekap"].border-\[var\(--primary\)\] { border-color: #34d399 !important; background: rgba(209, 250, 229, 0.45); border-radius: 10px 10px 0 0; }
+
+    table thead tr {
+      background: linear-gradient(90deg, rgba(186, 230, 253, 0.50), rgba(221, 214, 254, 0.45), rgba(254, 240, 138, 0.40), rgba(167, 243, 208, 0.45)) !important;
+    }
+
+    .preset-btn {
+      font-weight: 500;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+    .preset-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 10px -4px rgba(99, 102, 241, 0.35);
+    }
+    .preset-btn:nth-of-type(1) { background: rgba(186, 230, 253, 0.55) !important; border-color: rgba(56, 189, 248, 0.55) !important; }
+    .preset-btn:nth-of-type(2) { background: rgba(167, 243, 208, 0.55) !important; border-color: rgba(52, 211, 153, 0.55) !important; }
+    .preset-btn:nth-of-type(3) { background: rgba(254, 240, 138, 0.58) !important; border-color: rgba(234, 179, 8, 0.55) !important; }
+    .preset-btn:nth-of-type(4) { background: rgba(254, 215, 170, 0.60) !important; border-color: rgba(249, 115, 22, 0.50) !important; }
+    .preset-btn:nth-of-type(5) { background: rgba(221, 214, 254, 0.60) !important; border-color: rgba(139, 92, 246, 0.55) !important; }
+    .preset-btn:nth-of-type(6) { background: rgba(254, 205, 211, 0.65) !important; border-color: rgba(244, 63, 94, 0.55) !important; }
+
+    .kelas-badge-1 { background: rgba(186, 230, 253, 0.72); border-color: rgba(56, 189, 248, 0.75); }
+    .kelas-badge-2 { background: rgba(167, 243, 208, 0.72); border-color: rgba(52, 211, 153, 0.75); }
+    .kelas-badge-3 { background: rgba(254, 240, 138, 0.78); border-color: rgba(234, 179, 8, 0.70); }
+    .kelas-badge-4 { background: rgba(254, 215, 170, 0.78); border-color: rgba(249, 115, 22, 0.68); }
+    .kelas-badge-5 { background: rgba(221, 214, 254, 0.78); border-color: rgba(139, 92, 246, 0.70); }
+    .kelas-badge-6 { background: rgba(251, 207, 232, 0.78); border-color: rgba(236, 72, 153, 0.70); }
+
     @media print {
       @page {
         size: A4 portrait;
@@ -83,6 +191,7 @@
       }
       body {
         background: #ffffff !important;
+        background-image: none !important;
         color: #111827 !important;
       }
       body > *:not(#reportModal) {
@@ -116,20 +225,22 @@
     }
   </style>
 </head>
-<body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen">
+<body class="pastel-bg bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen">
 
   <!-- ==================== 1. HALAMAN LOGIN ==================== -->
   <div id="loginView" class="min-h-screen flex items-center justify-center p-4 sm:p-6">
-    <div class="w-full max-w-md bg-[var(--card)] border border-[var(--border)] rounded-2xl shadow-sm p-6 sm:p-8 fade-in">
+    <div class="w-full max-w-md bg-[var(--card)] border border-[var(--border)] rounded-3xl pastel-card overflow-hidden fade-in">
+      <div class="h-2 w-full" style="background: linear-gradient(90deg, #93c5fd, #c4b5fd, #fbcfe8, #fed7aa, #a7f3d0);"></div>
+      <div class="p-6 sm:p-8">
       <!-- Header Brand -->
       <div class="text-center mb-6">
-        <div class="w-12 h-12 rounded-2xl bg-[var(--primary)] text-[var(--primary-foreground)] flex items-center justify-center mx-auto mb-3 shadow-sm">
+        <div class="w-12 h-12 rounded-2xl pastel-brand-badge flex items-center justify-center mx-auto mb-3">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
           </svg>
         </div>
-        <h1 class="text-lg font-bold tracking-tight">Catatan Pelanggaran Siswa SD</h1>
-        <p class="text-xs text-[var(--muted-foreground)] mt-1">Kelas 1 – Kelas 6 • Silakan masuk dengan akun guru</p>
+        <h1 class="text-lg font-bold tracking-tight">Portal Guru SD</h1>
+        <p class="text-xs text-[var(--muted-foreground)] mt-1">Ceria, Tertib &amp; Berprestasi (Kelas 1 – 6) • Masuk dengan akun guru</p>
       </div>
 
       <!-- Form Login -->
@@ -175,7 +286,7 @@
 
         <button
           type="submit"
-          class="w-full py-2.5 px-4 rounded-xl bg-[var(--primary)] text-[var(--primary-foreground)] text-sm font-semibold hover:opacity-90 transition cursor-pointer"
+          class="w-full py-2.5 px-4 rounded-xl pastel-btn-primary text-sm font-semibold transition cursor-pointer"
         >
           Masuk Aplikasi
         </button>
@@ -194,6 +305,7 @@
           <span id="loginDbText">Penyimpanan Lokal (Bisa hubungkan Supabase setelah login)</span>
         </span>
       </div>
+      </div>
     </div>
   </div>
 
@@ -211,7 +323,7 @@
       <!-- Brand Sekolah -->
       <div class="px-4 h-16 flex items-center justify-between gap-2 border-b border-[var(--card-border)] shrink-0">
         <div class="flex items-center gap-3 min-w-0">
-          <div class="w-9 h-9 rounded-xl bg-[var(--primary)] text-[var(--primary-foreground)] flex items-center justify-center shrink-0">
+          <div class="w-9 h-9 rounded-xl pastel-brand-badge flex items-center justify-center shrink-0">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
             </svg>
@@ -240,9 +352,11 @@
           data-section="pelanggaran"
           class="sidebar-btn flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs font-semibold whitespace-nowrap transition cursor-pointer text-left"
         >
-          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
-          </svg>
+          <span class="w-7 h-7 rounded-lg sd-icon-coral flex items-center justify-center shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+            </svg>
+          </span>
           <span>Catatan Pelanggaran Siswa</span>
         </button>
 
@@ -251,9 +365,11 @@
           data-section="penilaian"
           class="sidebar-btn flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs font-semibold whitespace-nowrap transition cursor-pointer text-left"
         >
-          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-          </svg>
+          <span class="w-7 h-7 rounded-lg sd-icon-mint flex items-center justify-center shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </span>
           <span>Penilaian Ujian Siswa</span>
         </button>
 
@@ -262,9 +378,11 @@
           data-section="akun"
           class="sidebar-btn flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs font-semibold whitespace-nowrap transition cursor-pointer text-left"
         >
-          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
-          </svg>
+          <span class="w-7 h-7 rounded-lg sd-icon-lavender flex items-center justify-center shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+          </span>
           <span>Kelola Akun &amp; Akses</span>
         </button>
       </nav>
@@ -291,7 +409,8 @@
     <!-- Area Konten Kanan -->
     <div class="flex-1 flex flex-col min-w-0">
       <!-- Header Atas -->
-      <header class="sticky top-0 z-10 bg-[var(--card)] border-b border-[var(--border)]">
+      <header class="sticky top-0 z-10 bg-[var(--card)]/95 backdrop-blur border-b border-[var(--border)]">
+        <div class="sd-rainbow-bar"></div>
         <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
           <div class="flex items-center gap-3 min-w-0">
             <!-- Tombol Titik Tiga (⋮) untuk Buka / Tutup Sidebar -->
@@ -343,7 +462,7 @@
               <button
                 id="btnOpenReportPdf"
                 type="button"
-                class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-xl bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition cursor-pointer"
+                class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-xl pastel-btn-primary transition cursor-pointer"
                 title="Pratinjau & Simpan Laporan PDF"
               >
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -400,7 +519,7 @@
       <!-- ==================== TAB 0: DATA SISWA ==================== -->
       <section id="tab-siswa" class="hidden space-y-6 fade-in">
         <!-- Form Tambah / Edit Data Siswa -->
-        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl pastel-card p-5">
           <div class="flex items-center justify-between gap-4 mb-4">
             <div>
               <h2 id="formStudentTitle" class="text-sm font-bold">Tambah Data Siswa Baru</h2>
@@ -514,7 +633,7 @@
               <button
                 id="btnSubmitStudent"
                 type="submit"
-                class="px-5 py-2.5 rounded-xl bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold hover:opacity-90 transition cursor-pointer shadow-sm"
+                class="px-5 py-2.5 rounded-xl pastel-btn-primary text-xs font-semibold transition cursor-pointer shadow-sm"
               >
                 Simpan Data Siswa
               </button>
@@ -523,7 +642,7 @@
         </div>
 
         <!-- Daftar Data Siswa + Pencarian NIS, Nama, Kelas -->
-        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl pastel-card overflow-hidden">
           <div class="p-4 sm:p-5 border-b border-[var(--card-border)] space-y-3">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div>
@@ -590,28 +709,28 @@
       <!-- ==================== TAB 1: CATATAN PELANGGARAN ==================== -->
       <section id="tab-pelanggaran" class="space-y-6 fade-in">
 
-        <!-- Ringkasan Angka -->
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-          <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4">
-            <p class="text-xs text-[var(--muted-foreground)]">Total Catatan</p>
+        <!-- Ringkasan Angka (Pastel) -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3.5">
+          <div class="pastel-kpi-sky pastel-card border rounded-2xl p-4">
+            <p class="text-xs text-[var(--muted-foreground)] font-medium">Total Catatan</p>
             <p id="statTotalRecords" class="text-2xl font-bold tabular-nums mt-1">0</p>
           </div>
-          <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4">
-            <p class="text-xs text-[var(--muted-foreground)]">Siswa Tercatat</p>
+          <div class="pastel-kpi-lavender pastel-card border rounded-2xl p-4">
+            <p class="text-xs text-[var(--muted-foreground)] font-medium">Siswa Tercatat</p>
             <p id="statUniqueStudents" class="text-2xl font-bold tabular-nums mt-1">0</p>
           </div>
-          <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4">
-            <p class="text-xs text-[var(--muted-foreground)]">Total Poin</p>
+          <div class="pastel-kpi-peach pastel-card border rounded-2xl p-4">
+            <p class="text-xs text-[var(--muted-foreground)] font-medium">Total Poin</p>
             <p id="statTotalPoints" class="text-2xl font-bold tabular-nums mt-1 text-[var(--warning)]">0</p>
           </div>
-          <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4">
-            <p class="text-xs text-[var(--muted-foreground)]">Catatan Hari Ini</p>
+          <div class="pastel-kpi-mint pastel-card border rounded-2xl p-4">
+            <p class="text-xs text-[var(--muted-foreground)] font-medium">Catatan Hari Ini</p>
             <p id="statTodayRecords" class="text-2xl font-bold tabular-nums mt-1 text-[var(--success)]">0</p>
           </div>
         </div>
 
         <!-- Form Input Langsung (Mudah Diisi Tanpa Harus Cari Tombol) -->
-        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl pastel-card p-5">
           <div class="flex items-center justify-between gap-4 mb-4">
             <div>
               <h2 id="formViolationTitle" class="text-sm font-bold">Input Catatan Pelanggaran Baru</h2>
@@ -746,7 +865,7 @@
               <button
                 id="btnSubmitViolation"
                 type="submit"
-                class="px-5 py-2.5 rounded-xl bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold hover:opacity-90 transition cursor-pointer shadow-sm"
+                class="px-5 py-2.5 rounded-xl pastel-btn-primary text-xs font-semibold transition cursor-pointer shadow-sm"
               >
                 Simpan Catatan
               </button>
@@ -755,7 +874,7 @@
         </div>
 
         <!-- Tabel Daftar Catatan Pelanggaran -->
-        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl pastel-card overflow-hidden">
           <div class="p-4 sm:p-5 border-b border-[var(--card-border)] space-y-3">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div>
@@ -961,7 +1080,7 @@
         </div>
 
         <!-- Grafik Sebaran per Kelas 1-6 -->
-        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl pastel-card p-5">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
             <div>
               <h2 class="text-sm font-bold">Grafik Pelanggaran per Kelas (Kelas 1 – 6 SD)</h2>
@@ -972,7 +1091,7 @@
         </div>
 
         <!-- Tabel Rekap Poin per Siswa -->
-        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl pastel-card overflow-hidden">
           <div class="p-4 sm:p-5 border-b border-[var(--card-border)] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div>
               <h2 class="text-sm font-bold">Rekap Total Poin per Siswa</h2>
@@ -1006,7 +1125,7 @@
         </div>
 
         <!-- Rincian Pelanggaran Siswa Terpilih (muncul saat memilih Per Nama Siswa) -->
-        <div id="rekapStudentDetailCard" class="hidden bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden fade-in">
+        <div id="rekapStudentDetailCard" class="hidden bg-[var(--card)] border border-[var(--border)] rounded-2xl pastel-card overflow-hidden fade-in">
           <div class="p-4 sm:p-5 border-b border-[var(--card-border)] flex items-center justify-between gap-3">
             <div>
               <h2 id="rekapDetailTitle" class="text-sm font-bold">Rincian Pelanggaran Siswa</h2>
@@ -1035,28 +1154,28 @@
 
       <!-- ==================== MODUL 2: PENILAIAN UJIAN SISWA ==================== -->
       <section id="tab-penilaian" class="hidden space-y-6 fade-in">
-        <!-- Ringkasan Nilai Ujian -->
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-          <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4">
-            <p class="text-xs text-[var(--muted-foreground)]">Total Penilaian</p>
+        <!-- Ringkasan Nilai Ujian (Pastel) -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3.5">
+          <div class="pastel-kpi-sky pastel-card border rounded-2xl p-4">
+            <p class="text-xs text-[var(--muted-foreground)] font-medium">Total Penilaian</p>
             <p id="examStatTotal" class="text-2xl font-bold tabular-nums mt-1">0</p>
           </div>
-          <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4">
-            <p class="text-xs text-[var(--muted-foreground)]">Rata-Rata Nilai</p>
+          <div class="pastel-kpi-lavender pastel-card border rounded-2xl p-4">
+            <p class="text-xs text-[var(--muted-foreground)] font-medium">Rata-Rata Nilai</p>
             <p id="examStatAvg" class="text-2xl font-bold tabular-nums mt-1 text-[var(--primary)]">0</p>
           </div>
-          <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4">
-            <p class="text-xs text-[var(--muted-foreground)]">Tuntas (≥ KKM 70)</p>
+          <div class="pastel-kpi-mint pastel-card border rounded-2xl p-4">
+            <p class="text-xs text-[var(--muted-foreground)] font-medium">Tuntas (≥ KKM 70)</p>
             <p id="examStatPass" class="text-2xl font-bold tabular-nums mt-1 text-[var(--success)]">0</p>
           </div>
-          <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4">
-            <p class="text-xs text-[var(--muted-foreground)]">Perlu Remedial (&lt; 70)</p>
+          <div class="pastel-kpi-rose pastel-card border rounded-2xl p-4">
+            <p class="text-xs text-[var(--muted-foreground)] font-medium">Perlu Remedial (&lt; 70)</p>
             <p id="examStatRem" class="text-2xl font-bold tabular-nums mt-1 text-[var(--error)]">0</p>
           </div>
         </div>
 
         <!-- Form Input / Edit Nilai Ujian Siswa -->
-        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl pastel-card p-5">
           <div class="flex items-center justify-between gap-4 mb-4">
             <div>
               <h2 id="formExamTitle" class="text-sm font-bold">Input Nilai Ujian Siswa</h2>
@@ -1178,7 +1297,7 @@
               <button
                 id="btnSubmitExam"
                 type="submit"
-                class="px-5 py-2.5 rounded-xl bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold hover:opacity-90 transition cursor-pointer shadow-sm"
+                class="px-5 py-2.5 rounded-xl pastel-btn-primary text-xs font-semibold transition cursor-pointer shadow-sm"
               >
                 Simpan Nilai Ujian
               </button>
@@ -1187,7 +1306,7 @@
         </div>
 
         <!-- Daftar Nilai Ujian + Filter & Export Excel -->
-        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl pastel-card overflow-hidden">
           <div class="p-4 sm:p-5 border-b border-[var(--card-border)] space-y-3">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div>
@@ -1258,7 +1377,7 @@
       <section id="tab-akun" class="hidden space-y-6 fade-in">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
           <!-- Form Tambah / Edit Akun Guru -->
-          <div class="lg:col-span-4 bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 h-fit">
+          <div class="lg:col-span-4 bg-[var(--card)] border border-[var(--border)] rounded-2xl pastel-card p-5 h-fit">
             <div class="flex items-center justify-between gap-2 mb-4">
               <div>
                 <h2 id="formAccountTitle" class="text-sm font-bold">Tambah Akun Guru</h2>
@@ -1316,7 +1435,7 @@
               <button
                 id="btnSubmitAccount"
                 type="submit"
-                class="w-full py-2.5 px-4 rounded-xl bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold hover:opacity-90 transition cursor-pointer"
+                class="w-full py-2.5 px-4 rounded-xl pastel-btn-primary text-xs font-semibold transition cursor-pointer"
               >
                 Simpan Akun Guru
               </button>
@@ -1324,7 +1443,7 @@
           </div>
 
           <!-- Daftar Akun Guru -->
-          <div class="lg:col-span-8 bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden">
+          <div class="lg:col-span-8 bg-[var(--card)] border border-[var(--border)] rounded-2xl pastel-card overflow-hidden">
             <div class="p-4 sm:p-5 border-b border-[var(--card-border)] flex items-center justify-between gap-4">
               <div>
                 <h2 class="text-sm font-bold">Daftar Akun Guru &amp; Akses</h2>
@@ -1394,7 +1513,7 @@
           <div id="sbTestResult" class="hidden text-xs rounded-xl px-3.5 py-2.5 border"></div>
 
           <div class="flex flex-wrap items-center gap-2">
-            <button id="btnConnectSupabase" type="submit" class="px-4 py-2 rounded-xl bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold hover:opacity-90 transition cursor-pointer">
+            <button id="btnConnectSupabase" type="submit" class="px-4 py-2 rounded-xl pastel-btn-primary text-xs font-semibold transition cursor-pointer">
               Uji &amp; Hubungkan Supabase
             </button>
             <button id="btnDisconnectSupabase" type="button" class="hidden px-4 py-2 rounded-xl border border-[var(--border)] text-xs font-medium hover:bg-[var(--content)] cursor-pointer">
@@ -1439,7 +1558,7 @@
           <button
             id="btnPrintPdfNow"
             type="button"
-            class="px-4 py-2 rounded-xl bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold hover:opacity-90 transition cursor-pointer"
+            class="px-4 py-2 rounded-xl pastel-btn-primary text-xs font-semibold transition cursor-pointer"
           >
             Cetak / Simpan PDF
           </button>
@@ -1494,7 +1613,8 @@
 
     const KELAS_SD = ['Kelas 1', 'Kelas 2', 'Kelas 3', 'Kelas 4', 'Kelas 5', 'Kelas 6'];
     const HARI_LIST = ['Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'];
-    const CHART_VARS = ['--chart-1', '--chart-2', '--chart-3', '--chart-4', '--chart-5', '--chart-6'];
+    const CHART_PASTELS = ['#38bdf8', '#34d399', '#facc15', '#fb923c', '#a78bfa', '#f472b6'];
+    function getKelasBadgeClass(k) { const n = String(k || '').replace(/[^1-6]/g, ''); return n ? `kelas-badge-${n}` : 'bg-[var(--content)] border-[var(--card-border)]'; }
 
     const SUPABASE_SQL = `create table if not exists public.guru_accounts (
   id uuid primary key default gen_random_uuid(),
@@ -1932,7 +2052,7 @@ on conflict (nis) do nothing;`;
       // Update gaya tombol sidebar
       document.querySelectorAll('.sidebar-btn').forEach(btn => {
         const active = btn.dataset.section === sectionName;
-        btn.classList.toggle('bg-[var(--card)]', active);
+        btn.classList.toggle('is-active', active);
         btn.classList.toggle('text-[var(--foreground)]', active);
         btn.classList.toggle('border', active);
         btn.classList.toggle('border-[var(--card-border)]', active);
@@ -2153,7 +2273,7 @@ on conflict (nis) do nothing;`;
           <tr class="hover:bg-[var(--content)] transition">
             <td class="py-3 px-4 whitespace-nowrap tabular-nums text-[var(--muted-foreground)]">${formatDateIndo(x.tanggal)}</td>
             <td class="py-3 px-4 font-semibold">${escapeHtml(x.nama_siswa)}</td>
-            <td class="py-3 px-4 whitespace-nowrap"><span class="px-2.5 py-0.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)] font-medium">${escapeHtml(x.kelas)}</span></td>
+            <td class="py-3 px-4 whitespace-nowrap"><span class="px-2.5 py-0.5 rounded-lg border font-medium ${getKelasBadgeClass(x.kelas)}">${escapeHtml(x.kelas)}</span></td>
             <td class="py-3 px-4">${escapeHtml(x.mata_pelajaran)}</td>
             <td class="py-3 px-4 whitespace-nowrap text-[var(--muted-foreground)]">${escapeHtml(x.jenis_ujian)}</td>
             <td class="py-3 px-4 text-center font-bold tabular-nums">${Number(x.nilai)}</td>
@@ -2389,7 +2509,7 @@ on conflict (nis) do nothing;`;
           <td class="py-3 px-4 font-mono tabular-nums whitespace-nowrap">${escapeHtml(s.nis)}</td>
           <td class="py-3 px-4 font-semibold">${escapeHtml(s.nama)}</td>
           <td class="py-3 px-4 whitespace-nowrap">
-            <span class="px-2.5 py-0.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)] font-medium">${escapeHtml(s.kelas)}</span>
+            <span class="px-2.5 py-0.5 rounded-lg border font-medium ${getKelasBadgeClass(s.kelas)}">${escapeHtml(s.kelas)}</span>
           </td>
           <td class="py-3 px-4 whitespace-nowrap">${escapeHtml(s.ttl || '-')}</td>
           <td class="py-3 px-4 text-center font-semibold">${escapeHtml(s.golongan_darah || '-')}</td>
@@ -2838,7 +2958,7 @@ on conflict (nis) do nothing;`;
             </td>
             <td class="py-3 px-4 font-semibold">${escapeHtml(v.nama_siswa)}</td>
             <td class="py-3 px-4 whitespace-nowrap">
-              <span class="px-2.5 py-0.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)] font-medium">${escapeHtml(v.kelas)}</span>
+              <span class="px-2.5 py-0.5 rounded-lg border font-medium ${getKelasBadgeClass(v.kelas)}">${escapeHtml(v.kelas)}</span>
             </td>
             <td class="py-3 px-4">${escapeHtml(v.jenis_pelanggaran)}</td>
             <td class="py-3 px-4 text-center">
@@ -3031,7 +3151,7 @@ on conflict (nis) do nothing;`;
       const stats = KELAS_SD.map((k, idx) => {
         const rows = scoped.filter(v => v.kelas === k);
         const pts = rows.reduce((s, r) => s + Number(r.point || 0), 0);
-        return { kelas: k, count: rows.length, points: pts, colorVar: CHART_VARS[idx % CHART_VARS.length] };
+        return { kelas: k, count: rows.length, points: pts, barColor: CHART_PASTELS[idx % CHART_PASTELS.length] };
       });
       const maxPts = Math.max(10, ...stats.map(s => s.points));
 
@@ -3044,7 +3164,7 @@ on conflict (nis) do nothing;`;
               <span class="text-[var(--muted-foreground)] tabular-nums">${s.count}x</span>
             </div>
             <div class="h-24 flex items-end">
-              <div class="w-full rounded-lg transition-all duration-300" style="height: ${s.points === 0 ? 8 : pct}%; background: var(${s.colorVar}); opacity: ${s.points === 0 ? 0.2 : 0.9};"></div>
+              <div class="w-full rounded-lg transition-all duration-300" style="height: ${s.points === 0 ? 8 : pct}%; background: ${s.barColor}; opacity: ${s.points === 0 ? 0.2 : 0.9};"></div>
             </div>
             <div class="text-xs font-semibold tabular-nums">${s.points} <span class="font-normal text-[var(--muted-foreground)]">poin</span></div>
           </div>
